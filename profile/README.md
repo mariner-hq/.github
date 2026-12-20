@@ -7,6 +7,7 @@
 <h1 align="center">Mariner</h1>
 
 <p align="center"><strong>Your media. Your server. Your rules, forever.</strong></p>
+<p align="center"><a href="https://github.com/mariner-hq">Mariner</a> · <a href="https://github.com/mariner-hq/mariner-docs">Documentation</a> · <a href="https://github.com/mariner-hq/mariner/releases">Releases</a> · <a href="https://github.com/mariner-hq/mariner-docs/blob/main/docs/roadmap.md">Roadmap</a></p>
 
 Mariner is an open-source, self-hosted media platform for the movies, shows and music you own.
 
@@ -14,7 +15,7 @@ It brings together a media server written in Rust, a web application and a growi
 
 We're building Mariner to be something you'd be happy to maintain on your server and equally happy to put in the hands of someone who has never heard of a server.
 
-[Get started](https://github.com/mariner-hq/mariner-docs/blob/main/docs/guide/quick-start.md) · [Documentation](https://github.com/mariner-hq/mariner-docs) · [Releases](https://github.com/mariner-hq/mariner/releases) · [Roadmap](https://github.com/mariner-hq/mariner-docs/blob/main/docs/roadmap.md)
+[Start with Docker](https://github.com/mariner-hq/mariner-docs/blob/main/docs/guide/quick-start.md) · [Install the binary](https://github.com/mariner-hq/mariner-docs/blob/main/docs/guide/binary.md) · [Watch on iPhone](https://github.com/mariner-hq/mariner-docs/blob/main/docs/guide/iphone.md)
 
 ## The Mariner family
 
@@ -57,12 +58,15 @@ Years from now, I want us to be able to sit down on the same couch, open a film 
 
 Mariner is young, actively developed and already in use.
 
-If you have a collection you'd like to bring to Mariner, start with the [installation guide](https://github.com/mariner-hq/mariner-docs/blob/main/docs/guide/quick-start.md).
-
-If something doesn't work, tell us. If you have an idea, share it. If you'd like to build something with us, you're welcome here.
-
-[Contribute](https://github.com/mariner-hq/mariner/blob/main/CONTRIBUTING.md) · [Report an issue](https://github.com/mariner-hq/mariner/issues) · [Report a vulnerability](https://github.com/mariner-hq/mariner/security/policy)
+[Ask a question](https://github.com/mariner-hq/mariner/discussions/categories/q-a), [share an idea](https://github.com/mariner-hq/mariner/discussions/categories/ideas) or [show us your setup](https://github.com/mariner-hq/mariner/discussions/categories/show-and-tell). If something isn't working, [find the right place to report it](https://github.com/mariner-hq/.github/blob/main/SUPPORT.md).
 
 ---
 
-*Built by one mariner, for the rest of us.*
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mariner-hq/.github/main/profile/logo.svg">
+    <img src="https://raw.githubusercontent.com/mariner-hq/.github/main/profile/logo-light.svg" width="40" alt="">
+  </picture>
+</p>
+<p align="center"><strong>Built by one Mariner, for the rest of us.</strong></p>
+<p align="center"><a href="https://github.com/mariner-hq#behind-the-lighthouse">Behind the Lighthouse</a> · <a href="https://github.com/mariner-hq/.github/blob/main/CONTRIBUTING.md">Contribute</a> · <a href="https://github.com/sponsors/mariner-hq">Support Mariner</a> · <a href="https://github.com/mariner-hq/.github/blob/main/SECURITY.md">Security</a></p>

@@ -1,0 +1,38 @@
+name: Bug report
+description: Report a problem with Mariner.
+labels:
+- bug
+body:
+- type: markdown
+  attributes:
+    value: This report is public. Remove credentials, private URLs and identifying media details. [Report vulnerabilities
+      privately](https://github.com/mariner-hq/.github/blob/main/SECURITY.md).
+- type: textarea
+  id: problem
+  attributes:
+    label: What went wrong?
+    description: Describe what happened and what you expected instead.
+  validations:
+    required: true
+- type: textarea
+  id: context
+  attributes:
+    label: Where did this happen?
+    description: For docs, link the page and step. For FFmpeg, include the image tag, architecture and driver version.
+      For other issues, name the affected component.
+  validations:
+    required: true
+- type: textarea
+  id: steps
+  attributes:
+    label: How can we reproduce it?
+    description: List the steps, starting from the last thing that worked.
+  validations:
+    required: true
+- type: textarea
+  id: evidence
+  attributes:
+    label: Logs or screenshots
+    description: Share a short redacted excerpt, screenshot or request ID if available.
+  validations:
+    required: false
